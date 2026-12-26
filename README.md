@@ -2,9 +2,7 @@
 
 Fire Goat Light marks the 2027 Lunar New Year and the Year of the Fire Goat. The palette pairs cinnabar and gold with warm ivory paper. Each of the four wallpapers includes a silent intro.
 
-[![First Spring, Jianzhi, Three Joys, Golden Bough](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![First Spring, Jianzhi, Three Joys, Golden Bough](screenshots/gallery.webp)
 
 ## Install
 
